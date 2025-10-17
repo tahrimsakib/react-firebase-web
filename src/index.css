@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.my-btn{
+    @apply btn btn-soft btn-accent mt-4 py-6
+}
